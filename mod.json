@@ -1,0 +1,29 @@
+{
+  "geode": "6.1.0",
+  "gd": {
+    "win": "2.2091",
+    "android": "2.2091",
+    "mac": "2.2091",
+    "ios": "2.2091"
+  },
+  "id": "yourname.geometrize-import",
+  "name": "Geometrize Import",
+  "version": "v0.1.0",
+  "developer": "yourname",
+  "description": "Imports Geometrize JSON (ellipses) into the editor as circle objects.",
+  "settings": {
+    "circle-id": {
+      "type": "int",
+      "name": "Circle object ID",
+      "description": "Object ID used for ellipses. Check it in the editor.",
+      "default": 1764
+    },
+    "scale-factor": {
+      "type": "float",
+      "name": "Units per pixel",
+      "default": 0.5,
+      "min": 0.05,
+      "max": 5.0
+    }
+  }
+}
