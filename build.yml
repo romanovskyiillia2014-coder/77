@@ -18,6 +18,7 @@ jobs:
           bindings-ref: main
           combine: true
           target: Android64
+          android-ndk-version: 27.3.13750724
 
   package:
     name: Package builds
